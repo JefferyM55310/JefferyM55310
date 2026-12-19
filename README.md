@@ -1,16 +1,25 @@
-## Hi there 👋
+# Good morning, I'm JefferyM55310
 
-<!--
-**JefferyM55310/JefferyM55310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who is never far from indie games
 
-Here are some ideas to get you started:
+> Howdy! I'm a platform engineer who enjoys game dev. Writes Kotlin. Speaks Japanese & Indonesian. Currently building side projects. ✨ 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** C++, PHP, JavaScript & React, C++ & Python, Bash, Haskell
+
+### About me
+
+- 💬 Ask me about web performance
+- 🌱 Learning Hindi and Vietnamese
+- 🔭 Currently building a game prototype
+- 🗣️ Learning Serbian & Danish
+
+### Fun fact
+
+- ⚡ I own more keyboards than desks.
+
+### When I'm not coding
+
+- Never far from rock climbing
+- Happiest with a coffee and a blank page
+
+_Thanks for stopping by!_
